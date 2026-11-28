@@ -1,0 +1,18 @@
+{"cursor": 1, "event": "assign", "values": ["east", "T5", 5]}
+{"cursor": 2, "event": "assign", "values": ["west", "T5", 3]}
+{"cursor": 3, "event": "pickup", "values": ["main", 1, "T5", 1, 110]}
+{"cursor": 4, "event": "ground", "values": ["main", 1, "east", 4, 120]}
+{"cursor": 5, "event": "mouth", "values": ["main", 1, 1, 124]}
+{"cursor": 6, "event": "ground", "values": ["main", 1, "east", 5, 130]}
+{"cursor": 7, "event": "stop", "values": ["main", 1, 127]}
+{"cursor": 8, "event": "offline", "values": ["main", 1]}
+{"cursor": 9, "event": "request", "values": ["hand", "east", 4, 5]}
+{"cursor": 10, "event": "online", "values": ["main", 2]}
+{"cursor": 11, "event": "mouth_late", "values": ["main", 1, 2, 129]}
+{"cursor": 12, "event": "inspect", "values": ["east", 4, "empty"]}
+{"cursor": 13, "event": "handoff", "values": ["east", 5, "verified", "H5"]}
+{"cursor": 14, "event": "correction", "values": ["H5", "plant_not_rooted"]}
+{"cursor": 15, "event": "inspect", "values": ["west", 2, "planted"]}
+{"cursor": 16, "event": "reverse", "values": ["main", 1, 125, 121]}
+{"cursor": 17, "event": "tray_count", "values": ["T5", 6]}
+{"cursor": 18, "event": "inspect", "values": ["east", 5, "needs_recheck"]}

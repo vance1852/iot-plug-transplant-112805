@@ -1,0 +1,18 @@
+{
+  "beds": {
+    "east": {
+      "pitch_cm": 30,
+      "access": "main"
+    },
+    "west": {
+      "pitch_cm": 30,
+      "access": "hand"
+    }
+  },
+  "tray": {
+    "id": "T5",
+    "variety": "V5",
+    "count": 8
+  },
+  "arrival_uncertainty_ticks": 7
+}
